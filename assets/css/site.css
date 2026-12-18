@@ -305,3 +305,29 @@ body[data-path="/design.html"] .content>.gallery{max-width:none}
 .compare__range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;-webkit-appearance:none;appearance:none}
 .compare__range:focus-visible~.compare__knob{outline:3px solid var(--navy);outline-offset:2px}
 .compare+.figcap,.compare figcaption{font-size:14.5px;line-height:1.4;color:var(--muted)}
+
+/* home page sections: one shared grid, so every heading and block lines up */
+.sec{padding:56px 0}
+.sec .wrap{display:grid;grid-template-columns:260px minmax(0,1fr);column-gap:56px;align-items:start}
+.sec__head h2{font-size:clamp(1.8rem,2.8vw,2.4rem);line-height:1.05;margin-bottom:10px}
+.sec__head .sec__intro{max-width:none;margin:0;font-size:16px;line-height:1.55}
+.sec__body{min-width:0}
+.sec__body>p{max-width:62ch;margin:0 0 .8rem}
+.sec__body>p:last-child{margin-bottom:0}
+.sec__body .pull{max-width:none;margin:0}
+.rules{list-style:none;border-top:2px solid var(--ink);margin:0}
+.rules li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:baseline;border-bottom:1px solid var(--rule);padding:13px 6px}
+.rules a{font-family:var(--head);font-stretch:90%;font-weight:600;font-size:17px;text-decoration:none;color:var(--navy)}
+.rules a:hover{text-decoration:underline}
+.rules span{color:var(--muted);font-size:16px;line-height:1.45}
+.rules__more{margin-top:14px}
+@media(max-width:900px){
+  .sec{padding:40px 0}
+  .sec .wrap{grid-template-columns:1fr;row-gap:16px}
+  .rules li{grid-template-columns:1fr;gap:2px}
+}
+
+/* work rows: give the project name room in the narrower column */
+.lrow__head{grid-template-columns:minmax(0,1.5fr) minmax(0,2fr) minmax(0,1fr) 28px}
+.lrow__name{font-size:28px}
+@media(max-width:900px){.lrow__head{grid-template-columns:1fr 24px}}

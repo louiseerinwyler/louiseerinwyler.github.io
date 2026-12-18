@@ -1,0 +1,7 @@
+title: Louise Wyler
+description: Internship portfolio, summer 2026
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

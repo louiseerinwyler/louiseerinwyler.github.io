@@ -4,7 +4,7 @@ title: "Louise Wyler"
 <section class="hero" id="top"><div class="wrap">
 <h1>Louise Wyler</h1>
 <p class="hero__meta">Information Systems | University of Florida | Class of 2027</p>
-<p class="hero__lede">I am an Information Systems student with experience building and evaluating AI-assisted tools. In 2026 I worked as a technology intern at a multistrategy investment firm, on a testing platform for a trade confirmation system, an expense reporting tool, and a data quality analysis. I also work in <a href="/design.html">graphic design and photography</a>.</p>
+<p class="hero__lede">I am an Information Systems student with experience building and evaluating AI-assisted tools. In 2026 I worked as a technology intern at a multistrategy investment firm, on a testing platform for a trade confirmation system, an expense reporting tool, and a data quality analysis.</p>
 <p class="hero__open">I am looking for full-time roles in AI workflow automation, agent development, and AI and technical consulting, beginning after I graduate in spring 2027.</p>
 <p class="hero__btns"><a href="mailto:louiseerinwyler@gmail.com">Email</a><a href="https://www.linkedin.com/in/louisewyler">LinkedIn</a></p>
 </div></section>

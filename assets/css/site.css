@@ -286,3 +286,22 @@ body[data-path="/design.html"] .content>.gallery{max-width:none}
   .bar__nav{flex-basis:100%;justify-content:space-between;gap:0}
   .bar__nav a{font-size:15px;padding:4px 0}
 }
+
+/* home page: the banner already shows the name, so the header keeps only the menu */
+.bar__name--hidden{position:absolute;left:-9999px}
+.bar__nav{margin-left:auto}
+@media(max-width:520px){.bar__nav{margin-left:0}}
+
+/* before and after photo comparison */
+.compare{position:relative;margin:1.2rem 0 1.6rem;max-width:560px;--pos:50%;overflow:hidden;background:#dfe6df;line-height:0;user-select:none}
+.compare img{display:block;width:100%;height:auto;border:0}
+.content .compare img{border:0;cursor:ew-resize}
+.compare__before{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.compare__line{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.25);pointer-events:none}
+.compare__knob{position:absolute;top:50%;left:var(--pos);width:38px;height:38px;margin:-19px 0 0 -19px;border-radius:50%;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.35);pointer-events:none;display:flex;align-items:center;justify-content:center;font:700 15px/1 var(--head);color:var(--navy)}
+.compare__tag{position:absolute;bottom:10px;padding:3px 10px;border-radius:3px;background:rgba(12,22,32,.72);color:#fff;font:600 13px/1.4 var(--head);pointer-events:none}
+.compare__tag--before{left:10px}
+.compare__tag--after{right:10px}
+.compare__range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;-webkit-appearance:none;appearance:none}
+.compare__range:focus-visible~.compare__knob{outline:3px solid var(--navy);outline-offset:2px}
+.compare+.figcap,.compare figcaption{font-size:14.5px;line-height:1.4;color:var(--muted)}

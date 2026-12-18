@@ -274,4 +274,12 @@
     };
     tiles.forEach(function (a, i) { a.addEventListener('click', function (e) { e.preventDefault(); openAt(i); }); });
   }
+
+  /* ---------- Before and after photo slider ---------- */
+  $$('.compare').forEach(function (box) {
+    var range = $('.compare__range', box);
+    if (!range) return;
+    var set = function () { box.style.setProperty('--pos', range.value + '%'); };
+    range.addEventListener('input', set); set();
+  });
 })();

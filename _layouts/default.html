@@ -21,7 +21,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="bar">
     <div class="bar__in">
-      <a class="bar__name" href="/">Louise Wyler</a>
+      {% if page.url == '/' %}<a class="bar__name bar__name--hidden" href="/">Louise Wyler</a>{% else %}<a class="bar__name" href="/">Louise Wyler</a>{% endif %}
       <nav class="bar__nav" aria-label="Main">
         <a href="/#work" data-spy="work">Work</a>
         <a href="/#skills" data-spy="skills">Skills</a>

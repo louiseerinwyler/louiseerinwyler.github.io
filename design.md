@@ -28,7 +28,7 @@ Alongside my technology work, I design marketing and social media content using 
 </div>
 
 <h2>Photography</h2>
-<p>Photographs from my travels, captured and edited by me. Select a photo to enlarge it.</p>
+<p class="gallery-intro">Photographs from my travels, captured and edited by me. Select a photo to enlarge it.</p>
 <div class="gallery">
 <a class="tile" href="/assets/photo-01.jpg" data-caption="St. Barth"><img src="/assets/photo-01.jpg" alt="Infinity pool above a turquoise bay, St. Barth" loading="lazy" style="object-position:50% 50%"><span class="cap">St. Barth</span></a>
 <a class="tile" href="/assets/photo-02.jpg" data-caption="Cenote in Akumal, Mexico"><img src="/assets/photo-02.jpg" alt="A flooded cave with stalactites, Akumal, Mexico" loading="lazy" style="object-position:50% 45%"><span class="cap">Cenote in Akumal, Mexico</span></a>

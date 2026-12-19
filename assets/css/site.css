@@ -36,11 +36,12 @@ img{max-width:100%;height:auto}
 
 /* hero */
 .hero{background:linear-gradient(135deg,#14263f 0%,#1f3a5f 60%,#2c5282 100%);color:#fff;padding:76px 0 68px}
+.hero .wrap{text-align:center}
 .hero h1{font-family:var(--head);font-stretch:80%;font-weight:800;font-size:clamp(3rem,7vw,5.2rem);line-height:.95;letter-spacing:-.01em;color:#fff;margin-bottom:12px}
 .hero__meta{font-family:var(--head);font-stretch:90%;font-weight:500;font-size:19px;color:#c3d1e6;margin-bottom:26px}
-.hero__lede{font-size:21px;line-height:1.6;max-width:62ch;color:#eef3fa;margin-bottom:14px}
-.hero__open{font-size:18px;line-height:1.6;max-width:62ch;color:#c3d1e6;margin-bottom:28px}
-.hero__btns{display:flex;gap:12px;flex-wrap:wrap}
+.hero__lede{font-size:21px;line-height:1.6;max-width:none;color:#eef3fa;margin-bottom:14px}
+.hero__open{font-size:18px;line-height:1.6;max-width:none;color:#c3d1e6;margin-bottom:28px}
+.hero__btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
 .hero__btns a{font-family:var(--head);font-stretch:90%;font-weight:600;font-size:16px;color:#fff;text-decoration:none;border:1.5px solid #fff;border-radius:3px;padding:9px 22px;transition:background .15s,color .15s}
 .hero__btns a:hover{background:#fff;color:var(--navy)}
 
@@ -121,17 +122,17 @@ img{max-width:100%;height:auto}
 
 /* skills matrix */
 .matrix-wrap{overflow-x:auto;border-top:2px solid var(--ink)}
-.matrix{width:100%;border-collapse:collapse;font-size:17px;min-width:560px}
-.matrix th,.matrix td{padding:9px 8px;border-bottom:1px solid var(--rule);text-align:center;font-weight:400}
-.matrix th[scope="row"]{text-align:left;font-weight:400;width:44%}
-.matrix .group th{text-align:left;font-family:var(--head);font-stretch:85%;font-weight:700;font-size:18px;color:var(--navy);padding-top:22px;border-bottom:1px solid var(--ink)}
+.matrix{width:100%;border-collapse:collapse;font-size:16px;line-height:1.35;min-width:560px}
+.matrix th,.matrix td{padding:6px 8px;border-bottom:1px solid var(--rule);text-align:center;font-weight:400}
+.matrix th[scope="row"]{text-align:left;font-weight:400;width:36%}
+.matrix .group th{text-align:left;font-family:var(--head);font-stretch:85%;font-weight:700;font-size:17px;color:var(--navy);padding-top:14px;border-bottom:1px solid var(--ink)}
 .matrix thead th{vertical-align:bottom;padding-bottom:10px;border-bottom:1px solid var(--ink)}
 .matrix__corner{text-align:left!important;font-family:var(--head);font-stretch:90%;font-weight:500;font-size:14px;color:var(--muted)}
-.col-btn{font-family:var(--head);font-stretch:85%;font-weight:700;font-size:16px;line-height:1.15;color:var(--navy);background:none;border:1px solid transparent;border-radius:3px;padding:6px 8px;cursor:pointer;transition:background .15s,color .15s}
+.col-btn{font-family:var(--head);font-stretch:85%;font-weight:700;font-size:15px;line-height:1.15;color:var(--navy);background:none;border:1px solid transparent;border-radius:3px;padding:6px 8px;cursor:pointer;transition:background .15s,color .15s}
 .col-btn:hover{border-color:var(--navy)}
 .col-btn[aria-pressed="true"]{background:var(--navy);color:#fff}
 .col-btn__short{display:none}
-.dot{display:inline-block;width:13px;height:13px;border-radius:50%;background:var(--navy);vertical-align:middle;transition:transform .2s,background .2s}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--navy);vertical-align:middle;transition:transform .2s,background .2s}
 .matrix.has-focus tr.skill{transition:opacity .2s}
 .matrix.has-focus tr.skill.dim{opacity:.28}
 .matrix td.on-col .dot{transform:scale(1.35);background:var(--flag)}
@@ -234,7 +235,7 @@ img{max-width:100%;height:auto}
 .gallery{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:1rem 0 2rem}
 body[data-path="/design.html"] .content{max-width:none}
 body[data-path="/design.html"] .content>*{max-width:74ch}
-body[data-path="/design.html"] .content>.gallery{max-width:none}
+body[data-path="/design.html"] .content>.gallery,body[data-path="/design.html"] .content>.gallery-intro{max-width:none}
 @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}}
 .gallery .tile{position:relative;display:block;aspect-ratio:1/1;overflow:hidden;background:#dfe6df}
 .content .gallery img{display:block;width:100%;height:100%;object-fit:cover;border:0;cursor:pointer;transition:transform .35s ease}
@@ -254,8 +255,8 @@ body[data-path="/design.html"] .content>.gallery{max-width:none}
 .hero__lede a{color:#fff;text-decoration-color:rgba(255,255,255,.6)}
 
 /* skills grid: same look on the Skills page, and a list layout on phones */
-.content .matrix{margin:0;font-size:17px}
-.content .matrix th,.content .matrix td{border:0;border-bottom:1px solid var(--rule);background:none;padding:9px 8px;text-align:center}
+.content .matrix{margin:0;font-size:16px}
+.content .matrix th,.content .matrix td{border:0;border-bottom:1px solid var(--rule);background:none;padding:6px 8px;text-align:center}
 .content .matrix th[scope="row"]{text-align:left}
 .content .matrix .group th{text-align:left;border-bottom:1px solid var(--ink);background:none}
 .content .matrix thead th{border-bottom:1px solid var(--ink)}
@@ -308,9 +309,10 @@ body[data-path="/design.html"] .content>.gallery{max-width:none}
 
 /* home page sections: one shared grid, so every heading and block lines up */
 .sec{padding:56px 0}
-.sec .wrap{display:grid;grid-template-columns:260px minmax(0,1fr);column-gap:56px;align-items:start}
+.sec .wrap{display:block}
 .sec__head h2{font-size:clamp(1.8rem,2.8vw,2.4rem);line-height:1.05;margin-bottom:10px}
-.sec__head .sec__intro{max-width:none;margin:0;font-size:16px;line-height:1.55}
+.sec__head{margin-bottom:22px}
+.sec__head .sec__intro{max-width:none;margin:0;font-size:17px;line-height:1.55}
 .sec__body{min-width:0}
 .sec__body>p{max-width:62ch;margin:0 0 .8rem}
 .sec__body>p:last-child{margin-bottom:0}
@@ -323,7 +325,6 @@ body[data-path="/design.html"] .content>.gallery{max-width:none}
 .rules__more{margin-top:14px}
 @media(max-width:900px){
   .sec{padding:40px 0}
-  .sec .wrap{grid-template-columns:1fr;row-gap:16px}
   .rules li{grid-template-columns:1fr;gap:2px}
 }
 

@@ -15,7 +15,7 @@ Every month, front-office staff built each employee's expense report by hand in 
 <p class="figcap">Filled boxes are steps where a person acts.</p>
 
 - Imports the card statement and produces monthly summaries, with reports labelled by the statement's closing dates.
-- Reads receipts with an AI vision model, from uploads or a monitored shared mailbox (attachments, email text, or forwarded emails). Anything it isn't sure of is left blank, never guessed.
+- Reads receipts with OpenAI's GPT Luna model, from uploads or a monitored shared mailbox (attachments, email text, or forwarded emails). Anything it isn't sure of is left blank, never guessed.
 - Matches receipts to card charges, groups them by charge, detects duplicates, combines multi-page receipts (automatically for extra photos in the same email), and splits files that hold several receipts. Ambiguous matches are left to a person, except a same-day tie.
 - Suggests accounting codes from merchant rules kept in a config file, and reuses codes that accounting corrects.
 - Checks company policy before signing: business purpose and attendees required, written confirmation for charges without a receipt, a "personal charge" option, and flags for daily and per-person meal limits and nightly hotel limits, which show as resolved once accounting adjusts them.
@@ -69,4 +69,4 @@ I presented the existing screens and how the tool works, and got feedback on eff
 - It currently runs under a temporary account, so it needs a proper service account before it can keep running.
 
 ## Tech
-Python, FastAPI, SQLite, pytest, openpyxl, a cloud AI vision model, company single sign-in, email intake, YAML configuration, Git.
+Python, FastAPI, SQLite, pytest, openpyxl, OpenAI GPT Luna (via API), company single sign-in, email intake, YAML configuration, Git.

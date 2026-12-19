@@ -205,6 +205,7 @@
       hs.forEach(function (h, i) { if (!h.id) h.id = 'sec-' + i; html += '<a href="#' + h.id + '">' + h.textContent + '</a>'; });
       toc.innerHTML = html;
       document.body.appendChild(toc);
+      content.classList.add('has-toc');
       if ('IntersectionObserver' in window) {
         var tl = $$('a', toc);
         var io2 = new IntersectionObserver(function (entries) {

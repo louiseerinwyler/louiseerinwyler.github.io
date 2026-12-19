@@ -4,13 +4,13 @@ title: "Louise Wyler"
 <section class="hero" id="top"><div class="wrap">
 <h1>Louise Wyler</h1>
 <p class="hero__meta">Information Systems | University of Florida | Class of 2027</p>
-<p class="hero__lede">I am an Information Systems student with experience building and evaluating AI-assisted tools. In 2026 I worked as a technology intern at a multistrategy investment firm, on a testing platform for a trade confirmation system, an expense reporting tool, and a data quality analysis.</p>
+<p class="hero__lede">I build and evaluate AI-assisted tools. In 2026 I worked as a technology intern at a multistrategy investment firm, on a testing platform for a trade confirmation system, an expense reporting tool, and a data quality analysis.</p>
 <p class="hero__open">I am looking for full-time roles in AI workflow automation, agent development, and AI and technical consulting, beginning after I graduate in spring 2027.</p>
 <p class="hero__btns"><a href="mailto:louiseerinwyler@gmail.com">Email</a><a href="https://www.linkedin.com/in/louisewyler">LinkedIn</a></p>
 </div></section>
 <section class="sec" id="work"><div class="wrap">
 <div class="sec__head"><h2>Work</h2>
-<p class="sec__intro">Three projects from my internship at a multistrategy investment fund, and one I built on my own. Open a row to step through how it works.</p></div>
+<p class="sec__intro">Three internship projects and one personal project. Open a row to step through how each one works.</p></div>
 <div class="sec__body">
 <div class="ledger">
 <div class="lrow" data-key="qa">
@@ -76,7 +76,7 @@ title: "Louise Wyler"
 <section class="sec" id="mentor"><div class="wrap">
 <div class="sec__head"><h2>From my mentor</h2></div>
 <div class="sec__body">
-<figure class="pull" style="max-width:64ch;margin:0;border-left:5px solid #1f3a5f;padding:2px 0 2px 26px">
+<figure class="pull" style="margin:0;border-left:5px solid #1f3a5f;padding:2px 0 2px 26px">
 <blockquote style="margin:0;font-style:italic;font-size:1.5rem;line-height:1.45;color:#17212b"><p>&ldquo;Louise rapidly identifies the essential elements of a problem and translates them into robust, working software. She raises questions whenever a requirement is ambiguous rather than proceeding on assumption, which on several occasions prevented avoidable errors, and she incorporates review feedback promptly and thoughtfully.&rdquo;</p></blockquote>
 <figcaption style="font-family:Archivo,Arial,sans-serif;font-size:16px;color:#55616c;margin-top:14px">&mdash; <b style="color:#1f3a5f">Yanbin Lin</b>, AI Researcher and technical mentor. <a href="https://www.linkedin.com/in/louisewyler">Read the full recommendation on LinkedIn</a></figcaption>
 </figure>
@@ -89,42 +89,27 @@ title: "Louise Wyler"
 {% include skills-matrix.html %}
 </div>
 </div></section>
-<section class="sec" id="approach"><div class="wrap">
-<div class="sec__head"><h2>How I check AI output</h2>
-<p class="sec__intro">Six rules from the projects above, each with the example that taught me.</p></div>
-<div class="sec__body">
-<ul class="rules">
-<li><a href="/approach.html#let-it-say-i-dont-know">Let it say &ldquo;I don&rsquo;t know&rdquo;</a><span>A blank is a visible problem. A guess is an invisible one.</span></li>
-<li><a href="/approach.html#keep-the-first-answer">Keep the first answer</a><span>Every correction becomes a measurement.</span></li>
-<li><a href="/approach.html#never-confirm-automatically">Never confirm automatically</a><span>A person confirms, and an edit voids the signature.</span></li>
-<li><a href="/approach.html#look-for-passes-that-proved-nothing">Look for passes that proved nothing</a><span>A &ldquo;hollow pass&rdquo; compared almost nothing.</span></li>
-<li><a href="/approach.html#ask-whether-other-sources-agree">Ask whether other sources agree</a><span>Real moves show up elsewhere. Errors usually don&rsquo;t.</span></li>
-<li><a href="/approach.html#say-what-you-measured-and-what-you-didnt">Say what you measured, and what you didn&rsquo;t</a><span>A smaller claim I can defend.</span></li>
-</ul>
-<p class="rules__more"><a href="/approach.html">Read the six rules</a></p>
-</div>
-</div></section>
 <section class="sec" id="timeline"><div class="wrap">
 <div class="sec__head"><h2>Timeline</h2></div>
 <div class="sec__body">
 <ul class="tl">
 <li><b>July to August 2026</b><p>Technology intern. Built the Trade Confirm QA tool and wrote extraction prompts for new security types.</p></li>
 <li><b>December 2026</b><p>Two-week extension. Directed the Expense Report Tool build and the Data Quality Analysis.</p></li>
-<li><b>Spring 2027</b><p>Final semester at the University of Florida, and the start of my full-time job search.</p></li>
+<li><b>Spring 2027</b><p>Final semester at the University of Florida. I graduate in May 2027.</p></li>
 </ul>
 </div>
 </div></section>
 <section class="sec" id="about"><div class="wrap">
 <div class="sec__head"><h2>About</h2></div>
 <div class="sec__body">
-<p>I started this internship with no experience in VS Code, GitHub, SQL, or Postman, and I now use all of them regularly. I use Claude and Claude Code, and my job is to plan the work, direct the assistant, review what it produces, and test it.</p>
+<p>I started this internship with no experience in VS Code, GitHub, SQL, or Postman, and I now use all of them regularly. I also wrote down <a href="/approach.html">six rules I use to check AI output</a>, each with the project example that taught me.</p>
 <p><a href="/about.html">More about me</a></p>
 </div>
 </div></section>
 <section class="sec" id="contact"><div class="wrap">
 <div class="sec__head"><h2>Contact</h2></div>
 <div class="sec__body">
-<p>I'm in my final semester at the University of Florida (spring 2027) and starting my full-time job search. I'm looking for roles in AI workflow automation, agent development, and AI and technical consulting. Email or LinkedIn is the best way to reach me.</p>
+<p>Email or LinkedIn is the best way to reach me.</p>
 <p class="contact"><a href="https://www.linkedin.com/in/louisewyler">LinkedIn</a><a href="https://github.com/louiseerinwyler">GitHub</a><a href="mailto:louiseerinwyler@gmail.com">Email</a></p>
 </div>
 </div></section>

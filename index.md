@@ -10,13 +10,22 @@ title: "Louise Wyler"
 </div></section>
 <section class="sec" id="work"><div class="wrap">
 <div class="sec__head"><h2>Work</h2>
-<p class="sec__intro">Three internship projects and one personal project. Open a row to step through how each one works.</p></div>
+<p class="sec__intro">Three internship projects and one personal project. Use the buttons to go straight to a project, or open a row to step through how it works.</p></div>
 <div class="sec__body">
+<style>
+.lrow__head{padding-bottom:12px}
+.lrow__links{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0 6px 22px calc((100% - 112px)/3 + 30px)}
+.lrow__links a{font-family:var(--head);font-stretch:90%;font-weight:600;font-size:16px;line-height:1.3;color:var(--navy);text-decoration:none;border:1.5px solid var(--navy);border-radius:3px;padding:7px 14px;transition:background .15s,color .15s}
+.lrow__links a:hover,.lrow__links a.is-main{background:var(--navy);color:#fff}
+.lrow__links a.is-main:hover{background:#10243d}
+@media(max-width:900px){.lrow__links{padding-left:6px}}
+</style>
 <div class="ledger">
 <div class="lrow" data-key="qa">
 <button class="lrow__head" type="button" aria-expanded="false" aria-controls="p-qa" id="h-qa">
 <span class="lrow__name">Trade Confirm QA</span><span class="lrow__what">A batch testing tool for an AI-assisted system that matches dealer trade confirmations to booked trades. I also wrote extraction prompts for new security types.</span><span class="lrow__stat">Used by operations</span><span class="lrow__chev" aria-hidden="true"></span>
 </button>
+<p class="lrow__links"><a class="is-main" href="/projects/trade-confirm-qa.html#architecture">See the diagram</a><a href="/projects/trade-confirm-qa.html">Full project page</a></p>
 <div class="lrow__panel" id="p-qa" role="region" aria-labelledby="h-qa"><div class="lrow__in"><div class="lrow__body">
 <ol class="steps">
 <li><button class="step" type="button" aria-selected="false">Choose trades</button><div class="step__body"><p data-what>Pick a trade type and a date range. The tool finds matching trades with read-only database queries.</p><p data-safe>It can only read, so it cannot change anything in production.</p></div></li>
@@ -26,12 +35,13 @@ title: "Louise Wyler"
 <li><button class="step" type="button" aria-selected="false">Flag suspicious passes</button><div class="step__body"><p data-what>A pass that compared almost nothing is marked as a hollow pass, and wrong-trade matches are flagged.</p><p data-safe>The cutoff is a rule of thumb that still needs validating.</p></div></li>
 </ol>
 <div class="lrow__side"><div class="detail" aria-live="polite"></div>
-<p class="detail__links"><a href="/projects/trade-confirm-qa.html">Read the full project</a></p><p class="detail__tags">Python, React, TypeScript, SQL</p></div>
+<p class="detail__tags">Python, React, TypeScript, SQL</p></div>
 </div></div></div></div>
 <div class="lrow" data-key="expense">
 <button class="lrow__head" type="button" aria-expanded="false" aria-controls="p-expense" id="h-expense">
 <span class="lrow__name">Expense Report Tool</span><span class="lrow__what">An AI-assisted web tool that turns card statements and receipts into expense reports, with review and approval steps. I directed the build.</span><span class="lrow__stat">In internal testing</span><span class="lrow__chev" aria-hidden="true"></span>
 </button>
+<p class="lrow__links"><a href="/projects/expense-report-tool.html">Full project page</a></p>
 <div class="lrow__panel" id="p-expense" role="region" aria-labelledby="h-expense"><div class="lrow__in"><div class="lrow__body">
 <ol class="steps">
 <li><button class="step" type="button" aria-selected="false">Read</button><div class="step__body"><p data-what>OpenAI's GPT Luna model reads each receipt image or PDF and returns structured fields: merchant, date, total, tax, card digits, and type.</p><p data-safe>Fields it is not sure about stay blank, never guessed. A person confirms every receipt.</p></div></li>
@@ -40,12 +50,13 @@ title: "Louise Wyler"
 <li><button class="step" type="button" aria-selected="false">Sign off</button><div class="step__body"><p data-what>The employee signs, accounting reviews, and an approver signs off. The company's Excel template is filled for each person.</p><p data-safe>Signatures are tied to the report, so any edit means signing again.</p></div></li>
 </ol>
 <div class="lrow__side"><div class="detail" aria-live="polite"></div>
-<p class="detail__links"><a href="/projects/expense-report-tool.html">Read the full project</a></p><p class="detail__tags">Python, FastAPI, SQLite, OpenAI GPT Luna</p></div>
+<p class="detail__tags">Python, FastAPI, SQLite, OpenAI GPT Luna</p></div>
 </div></div></div></div>
 <div class="lrow" data-key="dq">
 <button class="lrow__head" type="button" aria-expanded="false" aria-controls="p-dq" id="h-dq">
 <span class="lrow__name">Data Quality Analysis</span><span class="lrow__what">Are an outlier detector's flags in interest rate volatility data really errors? The project page has an interactive example.</span><span class="lrow__stat">Offline analysis</span><span class="lrow__chev" aria-hidden="true"></span>
 </button>
+<p class="lrow__links"><a href="/projects/data-quality-analysis.html">Full project page</a><a href="/projects/data-quality-analysis.html#try-the-example">Try the interactive example</a></p>
 <div class="lrow__panel" id="p-dq" role="region" aria-labelledby="h-dq"><div class="lrow__in"><div class="lrow__body">
 <ol class="steps">
 <li><button class="step" type="button" aria-selected="false">Check</button><div class="step__body"><p data-what>Flags are checked against the raw time series, then the underlying quotes, starting with the biggest clusters.</p><p data-safe>I worked from samples, so I describe results as samples, not totals.</p></div></li>
@@ -54,12 +65,13 @@ title: "Louise Wyler"
 <li><button class="step" type="button" aria-selected="false">Classify</button><div class="step__body"><p data-what>Flags become likely error, unsure, data problem, or not an outlier.</p><p data-safe>Known errors must never be classed as harmless. The build stops if one is.</p></div></li>
 </ol>
 <div class="lrow__side"><div class="detail" aria-live="polite"></div>
-<p class="detail__links"><a href="/projects/data-quality-analysis.html">Read the full project</a> <a href="/projects/data-quality-analysis.html#try-the-example">Try the interactive example</a></p><p class="detail__tags">Python, pandas, read-only SQL, AI assistants</p></div>
+<p class="detail__tags">Python, pandas, read-only SQL, AI assistants</p></div>
 </div></div></div></div>
 <div class="lrow" data-key="albert">
 <button class="lrow__head" type="button" aria-expanded="false" aria-controls="p-albert" id="h-albert">
 <span class="lrow__name">Albert</span><span class="lrow__what">A demo AI academic advisor for University of Florida students. I built it on my own time, separate from my internship. It uses Claude tool calling to read a sample degree audit and draft a plan.</span><span class="lrow__stat">Personal project, live demo</span><span class="lrow__chev" aria-hidden="true"></span>
 </button>
+<p class="lrow__links"><a href="https://louiseerinwyler.github.io/albert-ai-advisor/">Try the demo</a></p>
 <div class="lrow__panel" id="p-albert" role="region" aria-labelledby="h-albert"><div class="lrow__in"><div class="lrow__body">
 <ol class="steps">
 <li><button class="step" type="button" aria-selected="false">Ask</button><div class="step__body"><p data-what>A student picks a suggested question or types one about requirements, courses, or graduation.</p><p data-safe>Demo mode works without a key. Live mode uses the visitor's own key.</p></div></li>
@@ -68,7 +80,7 @@ title: "Louise Wyler"
 <li><button class="step" type="button" aria-selected="false">Answer with a note</button><div class="step__body"><p data-what>Every answer ends with an advisor note listing what a human advisor must still confirm.</p><p data-safe>It is a first pass, not a replacement for an advisor.</p></div></li>
 </ol>
 <div class="lrow__side"><div class="detail" aria-live="polite"></div><video class="demo" style="display:block;width:100%;max-width:520px;height:auto;margin-top:14px;border:1px solid #c6d1c8;border-radius:4px;background:#fff" controls muted playsinline preload="metadata" poster="/assets/albert-demo-poster.jpg" aria-label="A 25-second screen recording of Albert answering a question in demo mode"><source src="/assets/albert-demo.mp4" type="video/mp4"></video><p class="figcap" style="text-align:left;margin:.4rem 0 0">Screen recording of demo mode, 25 seconds.</p>
-<p class="detail__links"><a href="https://louiseerinwyler.github.io/albert-ai-advisor/">Try the demo</a></p><p class="detail__tags">HTML, CSS, JavaScript, the Claude API</p></div>
+<p class="detail__tags">HTML, CSS, JavaScript, the Claude API</p></div>
 </div></div></div></div>
 </div>
 </div>

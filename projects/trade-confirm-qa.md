@@ -28,6 +28,26 @@ Features added over time: saved run history and comparison with earlier runs, re
 
 ## Architecture
 
+<style>
+.content .stack{list-style:none;margin:1.2rem 0 .9rem;padding:0;display:flex;align-items:stretch;font-family:var(--head)}
+.content .stack li{margin:0;padding:0}
+.stack .stack__box{flex:1 1 0;min-width:0;text-align:center;background:var(--sheet);border:2px solid var(--navy);border-radius:4px;padding:18px 10px;line-height:1.35}
+.content .stack .stack__box{padding:18px 10px}
+.stack__box b{display:block;font-size:21px;font-weight:700;color:var(--navy)}
+.stack__box span{font-size:16px;color:var(--ink)}
+.stack__link{flex:0 0 104px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:15px;font-weight:600;color:var(--muted);line-height:1.2}
+.stack__link i{font-style:normal;font-size:26px;line-height:1;color:var(--navy)}
+@media(max-width:600px){.content .stack{flex-direction:column}.stack__link{flex:0 0 52px;flex-direction:row;gap:8px}.stack__link i{transform:rotate(90deg)}}
+</style>
+<ul class="stack" aria-label="The three layers of the tool">
+<li class="stack__box"><b>Frontend</b><span>React, TypeScript</span></li>
+<li class="stack__link"><span>API</span><i aria-hidden="true">&#8596;&#xFE0E;</i></li>
+<li class="stack__box"><b>Backend</b><span>Python</span></li>
+<li class="stack__link"><span>SQL</span><i aria-hidden="true">&#8596;&#xFE0E;</i></li>
+<li class="stack__box"><b>Database</b><span>Read-only</span></li>
+</ul>
+<p class="figcap" style="max-width:none;text-align:center">The three layers in brief. The full picture is below.</p>
+
 <div style="text-align:center"><img src="/assets/diagrams/trade-confirm-architecture.png" alt="Architecture of the QA testing tool" style="max-width:100%"></div>
 <p class="figcap">The filled box is the person using the tool. The red box is the only place the tool writes; everything else is read-only.</p>
 
@@ -40,9 +60,9 @@ I was given the existing prompt file and a field-mapping file. Operations had su
 When a match failed, I checked the logs to see how the information had been extracted and where it went wrong. That showed whether the cause was the extraction prompt or the matching step. I used an AI assistant to help read the API logs.
 
 ## My role on the QA tool
-- About 23 commits over roughly a month, and about 5,000 lines of code still in the tool that I wrote (Python backend, React and TypeScript frontend, SQL).
-- I wrote the backend (data lookups, PDF matching, results parsing, batch runner) and most of the web interface, plus two helper scripts: one that checks the database lookup and one that runs the full pipeline on a few PDFs.
-- My mentor reviewed my code, wrote the project plan, and wrote the unit tests. Several design decisions below were made with my mentor's direction, and I note where.
+- I directed the build using Claude as an AI coding assistant, which wrote the code: about 5,000 lines still in the tool (Python backend, React and TypeScript frontend, SQL), over about 23 commits in roughly a month.
+- I directed and tested the backend (data lookups, PDF matching, results parsing, batch runner) and most of the web interface, plus two helper scripts: one that checks the database lookup and one that runs the full pipeline on a few PDFs.
+- My mentor reviewed the code, wrote the project plan, and wrote the unit tests. Several design decisions below were made with my mentor's direction, and I note where.
 
 ## Design decisions
 1. **Account code comes straight from the database's account field**, instead of a separate name-matching lookup file. The tool then matches what users already see. The downside is that any error in that field is inherited. *(Done at my mentor's direction.)*
@@ -60,7 +80,7 @@ When a match failed, I checked the logs to see how the information had been extr
 - **Prompt or engine?** Telling an extraction problem from a matching problem meant reading logs closely, as described above.
 
 ## Testing
-- **What exists:** 4 unit tests (written by my mentor) and 2 verification scripts (mine).
+- **What exists:** 4 unit tests (written by my mentor) and 2 verification scripts (built with the AI assistant at my direction).
 - **What isn't tested:** the batch runner, run store, history reuse, production comparison, hollow-pass logic, two-leg handling, the matching rules, and the whole frontend.
 
 ## Limitations and what I'd do next

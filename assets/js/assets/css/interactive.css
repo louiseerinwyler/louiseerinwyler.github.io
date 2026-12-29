@@ -1,0 +1,48 @@
+/* Extra interactions: scroll reveal, project filter, copy email, ledger deep links. */
+(function () {
+'use strict';
+var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function $(s, c) { return (c || document).querySelector(s); }
+function $$(s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); }
+
+if (!reduce && 'IntersectionObserver' in window) {
+  var els = $$('.reveal');
+  if (els.length) {
+    document.documentElement.classList.add('has-reveal');
+    var ro = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); ro.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    els.forEach(function (el) { ro.observe(el); });
+  }
+}
+
+var rows = $$('.lrow'), btns = $$('.pfilter button');
+if (btns.length && rows.length) {
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.getAttribute('data-filter');
+      btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      rows.forEach(function (r) { r.hidden = !(f === 'all' || r.getAttribute('data-kind') === f); });
+    });
+  });
+}
+
+$$('[data-copy]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var text = btn.getAttribute('data-copy'), old = btn.textContent;
+    function done() { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = old; }, 1600); }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, done); else done();
+  });
+});
+
+$$('.lrow__head').forEach(function (head) {
+  head.addEventListener('click', function () {
+    var row = head.parentNode;
+    if (row.classList.contains('open') && row.getAttribute('data-key') && history.replaceState) {
+      history.replaceState(null, '', '#' + row.getAttribute('data-key'));
+    }
+  });
+});
+})();

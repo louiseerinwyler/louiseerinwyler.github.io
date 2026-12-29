@@ -1,0 +1,8 @@
+title: Louise Wyler
+description: Portfolio of Louise Wyler, Information Systems at the University of Florida. AI workflow automation, agents and technical consulting.
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
